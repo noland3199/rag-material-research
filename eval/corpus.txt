@@ -1,0 +1,26 @@
+0906.3114v1  Fabrication and characterization of iron pnictide wires and bulk materials through the powder-in-tube method
+0908.4043v1  A new 111 type iron pnictide superconductor LiFeP
+0908.4361v1  Spin-Phonon Coupling in Iron Pnictide Superconductors
+0912.4989v1  Iron pnictide superconductors: Electrons on the verge
+1010.2763v1  Critical temperatures in cuprate superconductors
+1112.3950v1  Quantum critical scaling at the edge of Fermi liquid stability in a cuprate superconductor
+1208.4389v1  Decrease of upper critical field with underdoping in cuprate superconductors
+1208.5862v1  Quantum Oscillations in Iron Pnictide Superconductors
+1401.3603v1  Tuning the critical temperature of cuprate superconductor films using self-assembled organic layers
+1508.07506v1  Competing Magnetic Fluctuations in Iron Pnictide Superconductors: Role of Ferromagnetic Spin Correlations Revealed by NMR
+1808.05984v2  Disorder raises the critical temperature of a cuprate superconductor
+1904.00201v2  Shot Noise as a probe for the pairing symmetry of Iron pnictide superconductors
+2204.11204v1  Nematic fluctuations in the non-superconducting iron pnictide BaFe$_{1.9-x}$Ni$_{0.1}$Cr$_{x}$As$_{2}$
+2608.10428v1  Quadrupolar phase transition in superconducting lanthanum hydride
+2608.14949v1  Anharmonicity and Nonadiabaticity in Hydride Superconductors
+2608.15745v3  Superconducting Hydride Mg2RhH6 Experimentally Achieved at Lower Pressure
+2608.18865v2  Synthesis and stability of high-$T_c$ LaH$_{10\pmδ}$ films at high pressures
+2609.35582v1  Periodic Trends and a Physics-Based Multistage Search for High-$T_c$ Hydride Superconductors
+2610.00489v1  Electronic structure and two-orbital model of the quadlayer La$_5$Ni$_4$O$_{13}$
+2610.20249v1  Bulk superconductivity in quintuple-layer square-planar nickelate La6Ni5O12
+2611.12788v2  Ambient-pressure superconductivity in bulk single crystals of La$_5$Ni$_4$O$_{10}$
+2611.17709v2  Theoretical exploration of ambient-pressure superconductivity in the bilayer nickelate: A strategy of atomic substitution for tuning chemical pressure
+2611.20170v1  Stabilization of LaH$_{10}$ with Thorium: Superconductivity in (La,Th)H$_{10}$ up to 232 K near 1 Mbar
+2611.30088v1  Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E_F$ of a candidate of ambient-pressure nickelate superconductors Sr$_3$Ni$_2$O$_5$Cl$_2$
+2611.39741v1  Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La$_3$Ni$_2$O$_7$
+cond-mat/0001258v1  D-XY Critical Behavior in Cuprate Superconductors

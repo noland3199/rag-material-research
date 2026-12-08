@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+graphrag_data/
+*.gpickle
+.venv/
+smoke_data/
+*_log.txt

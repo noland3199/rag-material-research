@@ -1,0 +1,15 @@
+# EXAMPLE question set. The format is one JSON object per line; lines starting with # are ignored.
+# Copy this to eval/questions.jsonl and REPLACE these with questions whose answers are in YOUR papers.
+# Fill expected_papers with the arXiv ID of the paper that contains the answer.
+# These examples are textbook facts. A model can answer them from memory, so they don't prove retrieval works.
+# Prefer paper-specific details (a particular sample, pressure, or doping level).
+# Aim for about 8 fact, 4 cross, and 3 unanswerable questions.
+{"id": "q01", "type": "fact", "question": "What is the superconducting critical temperature of HgBa2Ca2Cu3O8 at ambient pressure?", "expected_numbers": [{"value": 134, "tolerance": 2}], "expected_papers": [], "reference": "About 133-135 K at ambient pressure."}
+{"id": "q02", "type": "fact", "question": "What is the critical temperature of YBa2Cu3O7?", "expected_numbers": [{"value": 92, "tolerance": 2}], "expected_papers": [], "reference": "About 92-93 K."}
+{"id": "q03", "type": "fact", "question": "What is the Tc of MgB2?", "expected_numbers": [{"value": 39, "tolerance": 1}], "expected_papers": [], "reference": "39 K."}
+{"id": "q04", "type": "fact", "question": "What is the Tc of fluorine-doped LaFeAsO?", "expected_numbers": [{"value": 26, "tolerance": 1}], "expected_terms": [["fluorine", "F-doped", "LaFeAsO1-xFx"]], "expected_papers": [], "reference": "About 26 K for LaFeAsO1-xFx."}
+{"id": "q05", "type": "fact", "question": "Under what pressure does La3Ni2O7 superconduct, and at what Tc?", "expected_numbers": [{"value": 80, "tolerance": 3}, {"value": 14, "tolerance": 2}], "expected_papers": [], "reference": "Near 80 K at pressures above roughly 14 GPa."}
+{"id": "q06", "type": "cross", "question": "How does the highest ambient-pressure Tc of cuprate superconductors compare with that of iron-based superconductors?", "expected_terms": ["cuprate", ["iron", "pnictide"]], "expected_papers": [], "reference": "Cuprates reach about 133-135 K at ambient pressure, far above iron-based superconductors (about 55 K)."}
+{"id": "q07", "type": "cross", "question": "Which dopants are reported to raise Tc across the cuprate papers, and which suppress it?", "expected_papers": [], "reference": "Fill in from your corpus."}
+{"id": "q08", "type": "unanswerable", "question": "What catalyst is used in the Haber-Bosch process?"}
+{"id": "q09", "type": "unanswerable", "question": "What is the melting point of tungsten?"}
